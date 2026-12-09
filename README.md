@@ -1,4 +1,6 @@
-# AlboMetrics — Plataforma de Gestión y Analítica Deportiva (Frontend)
+# AlboMetrics v1 — Idea Inicial (Frontend Base)
+
+> **Versión Inicial (v1):** Este repositorio conserva la primera versión funcional de **AlboMetrics**. El desarrollo activo, evolucionado a arquitectura profesional de producción, vive en [`Alesimm/albometrics-web`](https://github.com/Alesimm/albometrics-web).
 
 **AlboMetrics** es una aplicación web en React para la gestión estratégica y analítica deportiva del plantel profesional del **Club Social y Deportivo Colo-Colo**.
 
