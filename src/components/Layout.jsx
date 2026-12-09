@@ -113,7 +113,7 @@ const Layout = () => {
               className="w-5 h-5 sm:w-6 sm:h-6 object-contain opacity-95 group-hover:opacity-100 transition-opacity"
             />
             <span className="text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.18em] text-white whitespace-nowrap">
-              CC Analytics
+              AlboMetrics
             </span>
           </NavLink>
 
@@ -284,7 +284,7 @@ const Layout = () => {
               <div className="py-20 flex flex-col items-center justify-center select-none animate-fade-in">
                 <div className="w-7 h-7 rounded-full border-2 border-white/10 border-t-white animate-spin mb-3" />
                 <span className="text-[10px] uppercase font-mono tracking-[0.25em] text-neutral-400">
-                  CC Analytics // Cargando Módulo
+                  AlboMetrics // Cargando Módulo
                 </span>
               </div>
             }

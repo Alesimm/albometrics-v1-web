@@ -171,7 +171,7 @@ const Login = () => {
               Colo-Colo
             </p>
             <p className="text-neutral-500 font-semibold uppercase tracking-[0.2em] text-[10px] leading-none">
-              CC Analytics
+              AlboMetrics
             </p>
           </div>
           <img

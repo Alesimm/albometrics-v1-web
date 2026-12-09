@@ -245,7 +245,7 @@ const CentroMedico = () => {
           <div className="flex items-center gap-2.5 mb-2 flex-wrap">
             <span className="inline-block w-1.5 h-1.5 bg-white"></span>
             <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-neutral-400">
-              CC Analytics // Área Médica y Kinesiología
+              AlboMetrics // Área Médica y Kinesiología
             </span>
             <span className="text-[10px] uppercase font-bold tracking-[0.14em] text-neutral-300 border border-white/15 px-2 py-0.5 bg-white/[0.03]">
               Temporada 2026
@@ -624,7 +624,7 @@ const CentroMedico = () => {
       {/* Pie de pagina */}
       <footer className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[10px] uppercase tracking-widest text-neutral-600 gap-2">
         <p>
-          CC Analytics — Plataforma Oficial // Departamento Médico
+          AlboMetrics — Plataforma Oficial // Departamento Médico
         </p>
         <p>Fichas clínicas y seguimiento médico del plantel profesional</p>
       </footer>

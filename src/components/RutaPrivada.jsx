@@ -41,7 +41,7 @@ const RutaPrivada = ({ rolesPermitidos = null }) => {
       <div className="h-screen bg-[#050505] flex flex-col items-center justify-center text-white select-none">
         <div className="w-7 h-7 rounded-full border-2 border-white/10 border-t-white animate-spin mb-3" />
         <span className="text-[10px] uppercase font-mono tracking-[0.25em] text-neutral-400">
-          CC Analytics // Verificando sesión
+          AlboMetrics // Verificando sesión
         </span>
       </div>
     );

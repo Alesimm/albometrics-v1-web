@@ -1,12 +1,12 @@
-# CC Analytics — Plataforma de Gestión y Analítica Deportiva (Frontend)
+# AlboMetrics — Plataforma de Gestión y Analítica Deportiva (Frontend)
 
-**CC Analytics** es la aplicación web en React para la gestión estratégica del plantel profesional del **Club Social y Deportivo Colo-Colo** (Desarrollo Fullstack II — Duoc UC, Evaluación Parcial 3).
+**AlboMetrics** es una aplicación web en React para la gestión estratégica y analítica deportiva del plantel profesional del **Club Social y Deportivo Colo-Colo**.
 
 ---
 
-## Arquitectura Cliente-Servidor (Entrega 3)
+## Arquitectura Cliente-Servidor
 
-Este frontend se conecta vía `fetch` (`src/services/api.js`) con el servidor independiente **`cc-analytics-backend`** (`http://localhost:3001`), incorporando:
+Este frontend se conecta vía `fetch` (`src/services/api.js`) con el servidor independiente **`albometrics-api`** (`http://localhost:3001`), incorporando:
 - **Autenticación JWT (`POST /api/v1/auth/login`):** Emisión de token y verificación/renovación automática ante recargas de página (`F5`) mediante `GET /api/v1/auth/me`.
 - **Control de Acceso por Roles (RBAC):**
   - `ADMIN` (`admin@colocolo.cl` / `colo2026`): Acceso completo CRUD en las 8 pantallas.
@@ -40,13 +40,13 @@ Este frontend se conecta vía `fetch` (`src/services/api.js`) con el servidor in
 Necesitas **2 terminales** abiertas:
 1. **Terminal 1 (Backend — puerto `3001`):**
    ```bash
-   cd cc-analytics-backend
+   cd albometrics-api
    npm install
    npm run dev
    ```
 2. **Terminal 2 (Frontend — puerto `5173`):**
    ```bash
-   cd cc-analytics-react
+   cd albometrics-web
    npm install
    npm run dev
    ```
@@ -61,7 +61,5 @@ npm run build
 
 ---
 
-## Equipo de Desarrollo
-- **Alexander Simpertigue** (`Alesimm`) — Arquitectura Frontend/Backend, Lógica Táctica, JWT/RBAC y Testing
-- **Joseph** (`josephR`) — Documentación Técnica, Especificaciones, Control Clínico y Calendario
-- **Cristóbal** (`Cristobal`) — Diseño de Interfaces, Accesibilidad, Control de Calidad y Soporte Técnico
+## Autor
+- **Alexander Simpertigue** (`Alesimm`) — Proyecto personal Fullstack (React + Node.js/Express + SQLite)

@@ -85,7 +85,7 @@ const Soporte = () => {
     }
   };
 
-  // validaciones javascript propias segun reglas academicas
+  // validaciones del formulario de soporte
   const validarFormulario = () => {
     const nuevosErrores = {};
     let esValido = true;
@@ -293,7 +293,7 @@ const Soporte = () => {
           <div className="flex items-center gap-2.5 mb-2 flex-wrap">
             <span className="inline-block w-1.5 h-1.5 bg-white"></span>
             <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-neutral-400">
-              CC Analytics // Mesa de Ayuda
+              AlboMetrics // Mesa de Ayuda
             </span>
             <span className="text-[10px] uppercase font-bold tracking-[0.14em] text-neutral-300 border border-white/15 px-2 py-0.5 bg-white/[0.03]">
               Temporada 2026
@@ -873,7 +873,7 @@ const Soporte = () => {
 
       {/* pie de pagina institucional */}
       <footer className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[10px] uppercase tracking-widest text-neutral-500 gap-2">
-        <p>CC Analytics — Soporte Técnico Oficial // Colo-Colo</p>
+        <p>AlboMetrics — Soporte Técnico Oficial // Colo-Colo</p>
         <p>Mesa de Ayuda Operativa • Tiempo de atención promedio: 1.8 hrs</p>
       </footer>
     </div>

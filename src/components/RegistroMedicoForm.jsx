@@ -185,7 +185,7 @@ const RegistroMedicoForm = ({
         <div className="flex items-center justify-between border-b border-white/10 pb-4">
           <div>
             <span className="text-[9px] uppercase font-bold tracking-[0.25em] text-neutral-500">
-              CC Analytics // Área Médica y Kinesiología
+              AlboMetrics // Área Médica y Kinesiología
             </span>
             <h2 className="text-xl font-black uppercase tracking-wider text-white">
               {registro ? "Editar Ficha Clínica" : "Nuevo Registro de Lesión"}

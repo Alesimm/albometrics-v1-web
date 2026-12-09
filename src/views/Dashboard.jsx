@@ -148,10 +148,10 @@ const noticiasClub = [
     categoria: "Sistema",
     categoriaColor: "border-white/15 text-neutral-300 bg-white/[0.03]",
     fecha: "14 Abr 2026",
-    titulo: "Nuevas mejoras en los reportes individuales dentro de CC Analytics",
+    titulo: "Nuevas mejoras en los reportes individuales dentro de AlboMetrics",
     resumen:
       "Se optimizó la visualización de datos post partido para que analistas y entrenadores revisen el rendimiento de forma más ágil.",
-    fuente: "Equipo CC Analytics",
+    fuente: "Equipo AlboMetrics",
   },
 ];
 
@@ -213,7 +213,7 @@ const Dashboard = () => {
           <div className="flex items-center gap-2.5 mb-2 flex-wrap">
             <span className="inline-block w-1.5 h-1.5 bg-white"></span>
             <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-neutral-400">
-              CC Analytics // Analítica Deportiva
+              AlboMetrics // Analítica Deportiva
             </span>
             <span className="text-[10px] uppercase font-bold tracking-[0.14em] text-neutral-300 border border-white/15 px-2 py-0.5 bg-white/[0.03]">
               Temporada 2026
@@ -519,7 +519,7 @@ const Dashboard = () => {
       {/* pie de pagina */}
       <footer className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[10px] uppercase tracking-widest text-neutral-600 gap-2">
         <p>
-          CC Analytics — Plataforma Oficial de Gestión // Colo-Colo
+          AlboMetrics — Plataforma Oficial de Gestión // Colo-Colo
         </p>
         <p>Métricas consolidadas y control operativo del plantel</p>
       </footer>

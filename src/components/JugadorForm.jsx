@@ -146,7 +146,7 @@ const JugadorForm = ({ jugador, onGuardar, onCancelar, plantelActual = [] }) => 
         <div className="flex items-center justify-between border-b border-white/10 pb-4">
           <div>
             <span className="text-[9px] uppercase font-bold tracking-[0.25em] text-neutral-500">
-              CC Analytics // Ficha de Plantel
+              AlboMetrics // Ficha de Plantel
             </span>
             <h2 className="text-xl font-black uppercase tracking-wider text-white">
               {jugador ? "Editar Jugador" : "Nuevo Jugador"}

@@ -1,4 +1,4 @@
-// Datos y operaciones de persistencia simulada para Soporte Tecnico y Mesa de Ayuda de CC Analytics
+// Datos y operaciones de persistencia simulada para Soporte Tecnico y Mesa de Ayuda de AlboMetrics
 // Fuente de datos CRUD en JavaScript y persistencia en localStorage para Soporte Técnico
 
 export const TICKETS_INICIALES = [
